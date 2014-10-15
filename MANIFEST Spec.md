@@ -20,18 +20,18 @@ The MANIFEST file is searched for by the loader, which scans directories defined
 
 ## Sections
 
-### `general`
+#### `general`
 
 - `load` - Set to `true` to tell the loader the sample is allowed to be queued. Defaults to false, in which case the loader will skip the associated VCF file.
 
-### `sample`
+#### `sample`
 
 - `project` (required) - Specifies the project the sample is associated with.
 - `batch` (required) - Specifies the batch the sample is associated with.
 - `version` (required) - Specifies the version of the sample. This provides a mechanism for *updating* the view of the sample in Varify. Previous versions will not be removed or changed, but they will be unpublished in favor of the new version.
 - `sample` - Specifies the sample names contained in the VCF file. If not specified, they will be extracted from the VCF file itself.
 
-### `vcf`
+#### `vcf`
 
 - `file` (required) - The path to the file. This can be a relative or absolute path to the directory containing the MANIFEST file.
 - `md5` - And MD5 hex digest of the file. This is used during validation of the VCF file.
