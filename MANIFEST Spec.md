@@ -24,6 +24,11 @@ The MANIFEST file is searched for by the loader, which scans directories defined
 
 - `load` - Set to `true` to tell the loader the sample is allowed to be queued. Defaults to false, in which case the loader will skip the associated VCF file.
 
+#### `genome`
+
+- `name` - The name of the genome used
+- `version` - Version of the genome used, e.g. `hg19`
+
 #### `sample`
 
 - `project` (required) - Specifies the project the sample is associated with.
